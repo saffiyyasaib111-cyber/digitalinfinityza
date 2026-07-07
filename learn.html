@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>About Web Design</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap');
+
+body{
+    margin:0;
+    font-family: 'Inter', sans-serif;
+    background:#0a0a0a;
+    color:#eaeaea;
+}
+
+/* SECTION */
+.section{
+    padding:120px 20px;
+    max-width:900px;
+    margin:auto;
+}
+
+/* TITLE */
+h1{
+    font-size:42px;
+    font-weight:600;
+    letter-spacing:-1px;
+    margin-bottom:10px;
+    opacity:0;
+    transform:translateY(20px);
+    animation:fadeUp 0.8s ease forwards;
+}
+
+/* SUBTEXT */
+p.lead{
+    font-size:18px;
+    color:#b5b5b5;
+    line-height:1.6;
+    margin-bottom:60px;
+    opacity:0;
+    animation:fadeUp 0.8s ease forwards;
+    animation-delay:0.2s;
+}
+
+/* GRID */
+.grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+/* CARD */
+.card{
+    padding:20px 0;
+    border-top:1px solid #222;
+    opacity:0;
+    transform:translateY(20px);
+    transition:0.6s ease;
+}
+
+.card h3{
+    font-size:16px;
+    font-weight:500;
+    color:#ffffff;
+    margin-bottom:8px;
+}
+
+.card p{
+    font-size:14px;
+    color:#9a9a9a;
+    line-height:1.6;
+}
+
+/* SIMPLE REVEAL */
+.show{
+    opacity:1 !important;
+    transform:translateY(0) !important;
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* MOBILE */
+@media(max-width:700px){
+    .grid{
+        grid-template-columns:1fr;
+    }
+    h1{
+        font-size:32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="section">
+
+    <h1>What is Web Design?</h1>
+
+    <p class="lead">
+        Web design is not just about how a website looks — it’s about how it works, how it feels, 
+        and how effectively it turns visitors into clients.
+    </p>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>Purpose</h3>
+            <p>We design websites that help businesses look credible and attract real customers online.</p>
+        </div>
+
+        <div class="card">
+            <h3>Why it matters</h3>
+            <p>Your website is often the first impression — and people decide within seconds if they trust you.</p>
+        </div>
+
+        <div class="card">
+            <h3>Focus</h3>
+            <p>Clean layout, strong structure, mobile-first design, and clear user flow that guides action.</p>
+        </div>
+
+        <div class="card">
+            <h3>Process</h3>
+            <p>We plan, design, refine, and build websites that feel modern, fast, and intentional.</p>
+        </div>
+
+        <div class="card">
+            <h3>Who it’s for</h3>
+            <p>Small businesses, startups, freelancers, and personal brands building an online presence.</p>
+        </div>
+
+        <div class="card">
+            <h3>Outcome</h3>
+            <p>A website that doesn’t just exist — it brings trust, leads, and long-term growth.</p>
+        </div>
+
+    </div>
+</section>
+
+<script>
+const cards = document.querySelectorAll('.card');
+
+const observer = new IntersectionObserver(entries=>{
+    entries.forEach(entry=>{
+        if(entry.isIntersecting){
+            entry.target.classList.add('show');
+        }
+    });
+},{threshold:0.15});
+
+cards.forEach(card=>{
+    observer.observe(card);
+});
+</script>
+
+</body>
+</html>

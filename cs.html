@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Case Studies | Experience Models</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-pure: #000000;
+            --bg-surface: #0a1120;
+            --tech-blue: #0052ff;
+            --tech-blue-glow: rgba(0, 82, 255, 0.15);
+            --border-muted: rgba(0, 82, 255, 0.2);
+            --text-main: #ffffff;
+            --text-muted: #8a99ad;
+        }
+
+        /* Fluid, non-clipping reset rules */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: var(--bg-pure);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Fixed Navigation Header Frame */
+        header {
+            width: 100%;
+            padding: 1.5rem 5%;
+            background: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-b: 1px solid var(--border-muted);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .studio-brand {
+            font-size: 1.25rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            color: var(--text-main);
+            text-decoration: none;
+        }
+
+        .studio-brand span {
+            color: var(--tech-blue);
+        }
+
+        .back-gallery-btn {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+            text-decoration: none;
+            letter-spacing: 1px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .back-gallery-btn:hover {
+            color: var(--tech-blue);
+        }
+
+        /* Core Section Layout Framework */
+        .wrapper {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 5%;
+        }
+
+        .page-intro {
+            margin-bottom: 5rem;
+            max-width: 800px;
+        }
+
+        .page-intro h1 {
+            font-size: clamp(2.2rem, 5vw, 3.8rem);
+            line-height: 1.15;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            letter-spacing: -1px;
+        }
+
+        .page-intro p {
+            color: var(--text-muted);
+            font-size: clamp(1rem, 2vw, 1.25rem);
+            font-weight: 300;
+        }
+
+        /* Independant Case Study Container Div Blocks */
+        .case-study-block {
+            background-color: var(--bg-surface);
+            border: 1px solid var(--border-muted);
+            border-radius: 20px;
+            padding: clamp(1.5rem, 4vw, 3.5rem);
+            margin-bottom: 4rem;
+            transition: border-color 0.4s ease, box-shadow 0.4s ease;
+        }
+
+        .case-study-block:hover {
+            border-color: var(--tech-blue);
+            box-shadow: 0 10px 40px var(--tech-blue-glow);
+        }
+
+        /* Section Meta Tag Elements */
+        .meta-strip {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .tag-category {
+            font-size: 0.75rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--tech-blue);
+        }
+
+        .tag-classification {
+            font-size: 0.7rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            background: rgba(0, 82, 255, 0.1);
+            border: 1px solid rgba(0, 82, 255, 0.2);
+            color: #4d88ff;
+            padding: 0.25rem 0.75rem;
+            border-radius: 4px;
+        }
+
+        .project-title {
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 700;
+            margin-bottom: 2rem;
+            letter-spacing: -0.5px;
+        }
+
+        /* Sub-grid narrative formatting rules to safeguard responsive scaling */
+        .content-layout {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 2.5rem;
+            margin-bottom: 2rem;
+        }
+
+        @media (min-width: 992px) {
+            .content-layout {
+                grid-template-columns: 1.2fr 1.8fr;
+                gap: 4rem;
+            }
+        }
+
+        .intent-column h3, .strategy-column h3 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            color: var(--text-muted);
+            margin-bottom: 0.75rem;
+            font-weight: 600;
+        }
+
+        .intent-column p, .strategy-column p {
+            font-size: 0.95rem;
+            color: #d1d5db;
+            font-weight: 300;
+            margin-bottom: 1.5rem;
+        }
+
+        /* Visual Media Blueprint Placeholder Area */
+        .mock-viewport-frame {
+            width: 100%;
+            height: 240px;
+            background: linear-gradient(135deg, #020617 0%, #0f172a 100%);
+            border: 1px dashed var(--border-muted);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+            margin-top: 1.5rem;
+        }
+
+        .mock-viewport-frame::before {
+            content: '[ High-Fidelity Interactive Concept Viewport ]';
+            font-family: monospace;
+            font-size: 0.8rem;
+            color: rgba(0, 82, 255, 0.4);
+            letter-spacing: 1px;
+            text-align: center;
+            padding: 0 1rem;
+        }
+
+        /* Performance Data Metrics Banner Layout */
+        .metrics-banner {
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            padding-top: 1.5rem;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        @media (min-width: 576px) {
+            .metrics-banner {
+                flex-direction: row;
+                align-items: center;
+                justify-content: space-between;
+            }
+        }
+
+        .metric-data {
+            font-size: 0.85rem;
+            color: var(--text-muted);
+        }
+
+        .metric-data strong {
+            color: var(--text-main);
+            font-weight: 600;
+        }
+
+        /* Global Call To Action Interface Footer elements */
+        .footer-cta {
+            text-align: center;
+            margin-top: 6rem;
+            padding: 4rem 2rem;
+            background: radial-gradient(circle at center, var(--tech-blue-glow) 0%, transparent 70%);
+            border-radius: 20px;
+            border: 1px solid rgba(0, 82, 255, 0.05);
+        }
+
+        .footer-cta h2 {
+            font-size: clamp(1.5rem, 3vw, 2.2rem);
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .action-link {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 0.85rem 2.25rem;
+            background-color: var(--tech-blue);
+            color: var(--text-main);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+            border-radius: 30px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .action-link:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 0 25px var(--tech-blue);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="studio-brand">INFINITY<span>DIGITAL</span></a>
+        <a href="index.html#proof" class="back-gallery-btn">← Back To Engine</a>
+    </header>
+
+    <div class="wrapper">
+
+        <div class="page-intro">
+            <span class="tag-category" style="margin-bottom: 0.5rem; display: block;">Functional Architecture</span>
+            <h1>Engineering Proofs</h1>
+            <p>A granular analysis tracking business optimization logic, platform speeds, and custom functional layout strategies. Every platform item featured behaves as a dedicated presentation environment mockup built to test strict performance capabilities.</p>
+        </div>
+
+        <div id="case-study-01" class="case-study-block">
+            <div class="meta-strip">
+                <span class="tag-category">Hospitality Architecture</span>
+                <span class="tag-classification">Mock environment</span>
+            </div>
+            <h2 class="project-title">The Next Coffee Bean</h2>
+            
+            <div class="content-layout">
+                <div class="intent-column">
+                    <h3>The Strategic Intent</h3>
+                    <p>Most local coffee shops and cafés suffer from a frustrating digital workflow: every time a seasonal origin shifts, a roaster changes, or an artisanal item sells out, they have to navigate clunky website builders or pay an agency to update a basic text field. This proof-of-concept demonstrates how a luxury front-end layout can be completely disconnected from complicated backend management systems, giving a local business instant autonomy.</p>
+                    
+                    <div class="mock-viewport-frame"></div>
+                </div>
+                
+                <div class="strategy-column">
+                    <h3>The Architecture & Strategy</h3>
+                    <p>Traditional database management tools are too complex for busy café staff to update on the fly, leading to stale online menus and frustrated patrons.</p>
+                    <p>We hand-coded a clean layout frame that pulls its menu item descriptions, real-time prices, and stock tags dynamically from a single, secure online spreadsheet. The café manager simply types a new price or inventory status into an Excel-style sheet on their phone, and the restaurant’s web menu updates instantly across the public view within 250 milliseconds.</p>
+                </div>
+            </div>
+
+            <div class="metrics-banner">
+                <div class="metric-data">Performance Index: <strong>100/100 Google Lighthouse</strong></div>
+                <div class="metric-data">Structural Core: <strong>Pure Semantic HTML5 / Vanilla JS</strong></div>
+            </div>
+        </div>
+
+
+        <div id="case-study-02" class="case-study-block">
+            <div class="meta-strip">
+                <span class="tag-category">Luxury Destinations</span>
+                <span class="tag-classification">Mock environment</span>
+            </div>
+            <h2 class="project-title">Hotel Royalty Inn</h2>
+            
+            <div class="content-layout">
+                <div class="intent-column">
+                    <h3>The Strategic Intent</h3>
+                    <p>Premium boutique hotels and guest houses frequently lose thousands in booking revenue because their websites rely on clunky, generic third-party reservation widgets. These massive external frames break visual alignment, look horrible on mobile devices, and cause high premium-intent users to abandon the transaction path out of security concerns. This concept model targets how a bespoke layout repairs that friction point entirely.</p>
+                    
+                    <div class="mock-viewport-frame"></div>
+                </div>
+                
+                <div class="strategy-column">
+                    <h3>The Architecture & Strategy</h3>
+                    <p>Traditional hotel themes are structurally bloated, causing beautiful images of rooms and views to load sluggishly, while booking paths feel completely disconnected from the hotel's luxury real-world branding.</p>
+                    <p>We engineered a seamless, multi-tiered inline reservation stream wrapped directly into the core code canvas. High-resolution visuals utilize smart lazy-loading parameters that preserve data-saving pipelines on mobile screens while ensuring the presentation text remains crisp.</p>
+                </div>
+            </div>
+
+            <div class="metrics-banner">
+                <div class="metric-data">Conversion Path Target: <strong>+34% Projected Retainment</strong></div>
+                <div class="metric-data">Core Framework: <strong>CSS Elastic Grid Boundaries</strong></div>
+            </div>
+        </div>
+
+
+        <div id="case-study-03" class="case-study-block">
+            <div class="meta-strip">
+                <span class="tag-category">Lifestyle Brands</span>
+                <span class="tag-classification">Mock environment</span>
+            </div>
+            <h2 class="project-title">Model Agency Elite</h2>
+            
+            <div class="content-layout">
+                <div class="intent-column">
+                    <h3>The Strategic Intent</h3>
+                    <p>High-end fashion, modeling, and lifestyle brands rely 100% on high-fidelity visual media portfolios to secure corporate bookings. However, standard template sites fail to render uncompressed portfolio images effectively on mobile layouts without scaling problems, extreme image distortion, or massive load-time lagging. This model proves that elite media performance can be compressed into an ultra-fast, ultra-responsive grid layout.</p>
+                    
+                    <div class="mock-viewport-frame"></div>
+                </div>
+                
+                <div class="strategy-column">
+                    <h3>The Architecture & Strategy</h3>
+                    <p>Traditional media galleries cause major layout shifts and sluggish, staggered loading sequences when a visitor scrolls through dense talent indexes on a smartphone.</p>
+                    <p>We engineered an asynchronous, lightweight grid infrastructure that handles lightning-speed sorting and category filtering on the fly. The entire talent catalog indexes instantly through clean front-end logic scripts, entirely bypassing heavy database calls to keep transitions smooth.</p>
+                </div>
+            </div>
+
+            <div class="metrics-banner">
+                <div class="metric-data">Visual Shifts Metrics: <strong>0.0 Zero Cumulative Layout Shift (CLS)</strong></div>
+                <div class="metric-data">Asynchronous Pipeline: <strong>Front-End Script Filtering</strong></div>
+            </div>
+        </div>
+
+        <div class="footer-cta">
+            <h2>Ready to inspect execution frameworks?</h2>
+            <p style="color: var(--text-muted); font-size: 0.95rem; font-weight: 300;">Return to the main dashboard to check structural code models.</p>
+            <a href="index.html" class="action-link">Return to Core Workspace</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

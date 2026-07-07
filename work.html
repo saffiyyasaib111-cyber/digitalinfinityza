@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Archive | Saib Web Architects</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Montserrat:wght@200;400;600;700&family=Syncopate:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;900&display=swap'); 
+
+        :root {
+            --bg: #030303;
+            --accent: #d4af37;
+            --cyan: #00f2ff;
+            --text: #ffffff;
+            --border: rgba(255, 255, 255, 0.08);
+            --glass: rgba(255, 255, 255, 0.02);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; cursor: none; }
+        body { 
+            background-color: var(--bg); 
+            color: var(--text); 
+            font-family: 'Montserrat', sans-serif; 
+            overflow-x: hidden; 
+            line-height: 1.5;
+        }
+
+        .heading-font { font-family: 'Syncopate', sans-serif; }
+        .playfair { font-family: 'Playfair Display', serif; }
+        .tech-font { font-family: 'Orbitron', sans-serif; }
+
+        /* CUSTOM CURSOR */
+        #cursor {
+            width: 12px; height: 12px; background: #fff;
+            border-radius: 50%; position: fixed; pointer-events: none;
+            z-index: 9999; transition: transform 0.1s ease; mix-blend-mode: difference;
+        }
+
+        /* NAVIGATION */
+        nav {
+            position: fixed; top: 20px; left: 50%; transform: translateX(-50%);
+            z-index: 1000; background: rgba(255,255,255,0.03);
+            padding: 10px 20px; border-radius: 100px;
+            border: 1px solid var(--border); backdrop-filter: blur(30px);
+            display: flex; gap: 15px; width: 90%; max-width: max-content;
+            justify-content: center;
+        }
+        nav a { 
+            color: var(--text); text-decoration: none; font-size: clamp(7px, 2vw, 9px); 
+            text-transform: uppercase; letter-spacing: 2px; font-weight: 700;
+            white-space: nowrap;
+        }
+
+        /* SCROLL REVEAL */
+        .scroll-reveal { opacity: 0; transform: translateY(40px); transition: 1.2s cubic-bezier(0.2, 1, 0.3, 1); }
+        .reveal-visible { opacity: 1; transform: translateY(0); }
+
+        /* WORK ARCHIVE GRID */
+        .archive-container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 140px 20px 60px 20px; }
+        
+        .archive-card {
+            display: grid; grid-template-columns: 1fr; gap: 30px; 
+            background: var(--glass); border: 1px solid var(--border); 
+            border-radius: 24px; padding: 25px; margin-bottom: 60px;
+            transition: border-color 0.5s ease, transform 0.5s ease;
+        }
+        
+        @media (min-width: 1024px) { 
+            .archive-card { grid-template-columns: 1.2fr 1fr; padding: 50px; gap: 60px; align-items: center; } 
+            .archive-card:hover { border-color: var(--accent); transform: scale(1.005); }
+            .archive-card.alternate { grid-template-columns: 1fr 1.2fr; }
+        }
+
+        .image-viewport {
+            width: 100%; aspect-ratio: 16/10; border-radius: 16px; overflow: hidden;
+            border: 1px solid rgba(255,255,255,0.05); position: relative;
+        }
+
+        .btn-action {
+            display: inline-block; padding: 14px 30px; border: 1px solid var(--accent);
+            color: var(--accent); text-transform: uppercase; font-size: 10px;
+            letter-spacing: 2px; font-weight: 900; border-radius: 100px; text-decoration: none;
+            transition: all 0.3s ease; text-align: center;
+        }
+        .btn-action:hover { background: var(--accent); color: #000; box-shadow: 0 0 30px rgba(212,175,55,0.25); }
+
+        /* Disable custom cursor on mobile touch targets */
+        @media (max-width: 640px) {
+            #cursor { display: none; }
+            * { cursor: auto !important; }
+            nav { padding: 8px 15px; gap: 12px; }
+            .archive-container { padding-top: 100px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div id="cursor"></div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="work.html" style="color: var(--accent);">Work</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <main class="archive-container">
+        
+        <header class="mb-16 text-center lg:text-left max-w-2xl scroll-reveal">
+            <h2 class="tech-font text-cyan-500 text-[10px] tracking-[1em] mb-4 uppercase">SYSTEM_ARCHIVE</h2>
+            <h1 class="playfair italic text-4xl md:text-5xl lg:text-6xl text-white leading-tight">Selected <span class="text-[var(--accent)]">Digital Legacies</span></h1>
+            <p class="text-white/40 text-xs md:text-sm mt-4 font-light leading-relaxed tracking-wide">
+                A curated execution of secure architectures, custom client ecosystems, and ultra-premium modern visual systems built for 2026 landscapes.
+            </p>
+        </header>
+
+        <section class="py-12 border-t border-b border-white/5 my-4 scroll-reveal">
+            <div class="mb-8 text-center lg:text-left max-w-3xl">
+                <h2 class="tech-font text-cyan-500 text-[10px] tracking-[1em] mb-3 uppercase">OPERATIONAL_PROTOCOL</h2>
+                <h3 class="playfair italic text-3xl md:text-5xl mb-4 leading-tight">Comprehensive <span class="text-amber-500">Digital Engineering</span></h3>
+                <p class="font-light text-white/60 leading-relaxed text-sm md:text-base mb-4">
+                    At Infinity Digital Architects, we build complete, high performance digital ecosystems designed to maximize your operational efficiency and market visibility. We operate under a strict client-first mandate, meaning your specific workflows, business goals, and unique requirements shape our entire technical process. We don’t just build templates; we construct the custom digital architecture your business needs to scale safely, smoothly, and permanently.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                
+                <div class="bg-white/[0.02] border border-white/5 p-8 rounded-2xl backdrop-filter blur-xl hover:border-amber-500/30 transition-all duration-500">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <i data-lucide="table" class="text-amber-500 w-5 h-5"></i>
+                        <h4 class="tech-font text-[11px] tracking-[0.2em] uppercase text-white font-bold">Data Systems</h4>
+                    </div>
+                    <p class="text-xs md:text-sm text-white/50 leading-relaxed">
+                        We transform complex, chaotic business figures into clean, highly functional backend management matrices. By designing custom spreadsheet frameworks from the ground up, we build systems that handle your precise business logic, manage inventory, calculate margins, or track client profiles with absolute structural integrity.
+                    </p>
+                </div>
+
+                <div class="bg-white/[0.02] border border-white/5 p-8 rounded-2xl backdrop-filter blur-xl hover:border-cyan-500/30 transition-all duration-500">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <i data-lucide="qr-code" class="text-cyan-400 w-5 h-5"></i>
+                        <h4 class="tech-font text-[11px] tracking-[0.2em] uppercase text-white font-bold">QR Protocols</h4>
+                    </div>
+                    <p class="text-xs md:text-sm text-white/50 leading-relaxed">
+                        To bridge the gap between the physical world and your digital storefront, we engineer custom, high-fidelity QR code protocols. Branded and highly secure, they integrate seamlessly into your menus, business cards, signage, or packaging, triggering an instant, fluid transition directly to your platform right from their smartphone.
+                    </p>
+                </div>
+
+                <div class="bg-white/[0.02] border border-white/5 p-8 rounded-2xl backdrop-filter blur-xl hover:border-amber-500/30 transition-all duration-500 md:col-span-2 lg:col-span-1">
+                    <div class="flex items-center space-x-3 mb-6">
+                        <i data-lucide="globe" class="text-amber-500 w-5 h-5"></i>
+                        <h4 class="tech-font text-[11px] tracking-[0.2em] uppercase text-white font-bold">Global Visibility</h4>
+                    </div>
+                    <p class="text-xs md:text-sm text-white/50 leading-relaxed">
+                        We handle your entire visibility pipeline by managing direct Google Search Console indexing and configuring clean, semantic site maps. By aligning your site's underlying code with localized search parameters, we ensure your brand is structurally positioned to be found by customers explicitly looking for your services online.
+                    </p>
+                </div>
+
+            </div>
+
+            <div class="bg-white/[0.01] border border-white/5 rounded-2xl p-6 md:p-10 mb-12">
+                <div class="max-w-3xl mb-8">
+                    <span class="text-[9px] tech-font text-cyan-400 tracking-[0.3em] block mb-2 uppercase">SYSTEMS_INTELLIGENCE</span>
+                    <h3 class="playfair italic text-2xl md:text-4xl mb-4 text-white">Advanced Spreadsheet Engineering <span class="text-amber-500">(Made Simple)</span></h3>
+                    <p class="text-xs md:text-sm text-white/60 leading-relaxed">
+                        Think of a standard spreadsheet as a basic notebook where you manually write down numbers and cross your fingers that you don't make a math mistake. What we build for you is completely different—it is more like an intelligent, automated assistant that does all the thinking, calculating, and organizing for you behind the scenes. You only have to type in basic daily numbers, and the system handles the rest instantly.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-left">
+                    <div class="border-l-2 border-amber-500/40 pl-4">
+                        <h5 class="text-white text-xs md:text-sm font-semibold mb-1">Complete Automation</h5>
+                        <p class="text-white/40 text-xs leading-relaxed"> Instead of sitting with a phone calculator trying to figure out profits or expenses, we hardwire the math directly into the sheets. The moment you type a number, everything updates itself in real-time.</p>
+                    </div>
+                    <div class="border-l-2 border-cyan-500/40 pl-4">
+                        <h5 class="text-white text-xs md:text-sm font-semibold mb-1">The Master Dashboard</h5>
+                        <p class="text-white/40 text-xs leading-relaxed">We build a visually striking front page that acts like a car dashboard. Instead of confusing raw rows, you get clean, color-coded summaries, trackers, and automatic visual trend alerts.</p>
+                    </div>
+                    <div class="border-l-2 border-cyan-500/40 pl-4">
+                        <h5 class="text-white text-xs md:text-sm font-semibold mb-1">Human Error Protection</h5>
+                        <p class="text-white/40 text-xs leading-relaxed">We create strict internal guardrails. If an employee accidentally types text where money goes, or tries to delete a critical formula by mistake, the system gently blocks them and protects the data.</p>
+                    </div>
+                    <div class="border-l-2 border-amber-500/40 pl-4">
+                        <h5 class="text-white text-xs md:text-sm font-semibold mb-1">Smart Tracking Infrastructure</h5>
+                        <p class="text-white/40 text-xs leading-relaxed">The sheet monitors your records and automatically warns you when asset stock levels are running low, or highlights outstanding client profiles seamlessly so nothing ever slips through cracks.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-gradient-to-r from-white/[0.01] to-white/[0.03] border border-white/5 rounded-2xl p-6 md:p-8 flex flex-col lg:flex-row items-center justify-between gap-6">
+                <div class="max-w-2xl text-center lg:text-left">
+                    <span class="text-[9px] tech-font text-amber-500 tracking-[0.3em] block mb-2 uppercase">HANDOVER MASTERY & STANDBY SECURITY</span>
+                    <p class="text-xs md:text-sm text-white/70 leading-relaxed">
+                        Our commitment continues long after deployment. Once your system is ready, we conduct detailed, step-by-step walk-through briefs to ensure you and your team are fully confident and completely master the interface. Moving forward, we place your enterprise on active operational standby to deliver continuous tactical support, maintenance, and system updates as your business grows.
+                    </p>
+                </div>
+                <div class="text-center lg:text-right shrink-0">
+                    <span class="text-[10px] tech-font text-cyan-400 tracking-[0.2em] block uppercase font-bold">Sovereign Guarantee</span>
+                    <span class="text-[11px] text-white/30 font-light block mt-1">Client Imperative Focus</span>
+                </div>
+            </div>
+        </section>
+
+        <h2 class="tech-font text-[9px] tracking-[1em] text-center mb-16 opacity-20">PROJECT_ARCHIVE_DEPLOYMENTS</h2>
+
+        <div class="archive-card scroll-reveal">
+            <div class="image-viewport">
+                <div style="width: 100%; height: 100%; background: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?q=80&w=2070&auto=format&fit=crop') center/cover; filter: grayscale(1) sepia(0.15) contrast(1.15);"></div>
+            </div>
+            <div class="space-y-6">
+                <div class="flex items-center space-x-3">
+                    <span class="tech-font text-[9px] text-[var(--accent)] border border-[var(--accent)]/30 px-2 py-0.5 rounded">01</span>
+                    <p class="text-[var(--accent)] text-[9px] tracking-[.3em] font-bold uppercase">Boutique Commerce Flow</p>
+                </div>
+                <h3 class="heading-font text-2xl md:text-3xl italic tracking-tighter">Coffee Beans // <br>The Gold Standard</h3>
+                <p class="font-light text-white/60 leading-relaxed text-xs md:text-sm">
+                    An ultra-premium storefront interface executed for a Midlands roastery. Engineered with dark glassmorphism layout arrays, responsive spatial imagery balance, and a localized performance profile allowing menus to load gracefully on mobile.
+                </p>
+                
+                <div class="grid grid-cols-2 gap-4 border-t border-b border-white/5 py-4 my-2 text-[10px] tracking-wide">
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">Architecture</span> Tailwind CSS / HTML5</div>
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">Deployment</span> GitHub Live Pages</div>
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">System Profile</span> Immersive UI Extraction</div>
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">Target Market</span> Pietermaritzburg, ZA</div>
+                </div>
+
+                <div class="pt-2">
+                    <a href="https://saffiyyasaib111-cyber.github.io/coffeebeann/" target="_blank" class="btn-action">Launch Experience</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="archive-card alternate scroll-reveal">
+            <div class="image-viewport lg:order-last">
+                <div style="width: 100%; height: 100%; background: url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?q=80&w=1964&auto=format&fit=crop') center/cover; filter: grayscale(1) contrast(1.1);"></div>
+            </div>
+            <div class="space-y-6">
+                <div class="flex items-center space-x-3">
+                    <span class="tech-font text-[9px] text-cyan-400 border border-cyan-400/30 px-2 py-0.5 rounded">02</span>
+                    <p class="text-cyan-400 text-[9px] tracking-[.3em] font-bold uppercase">Talent Infrastructure</p>
+                </div>
+                <h3 class="heading-font text-2xl md:text-3xl italic tracking-tighter">AURA // <br>Talent Architecture</h3>
+                <p class="font-light text-white/60 leading-relaxed text-xs md:text-sm">
+                    A digital ecosystem built to connect human aesthetics with custom engineering. Incorporates smooth client vectors, custom state wrappers, and a minimalist design logic intended to challenge traditional directory models.
+                </p>
+
+                <div class="grid grid-cols-2 gap-4 border-t border-b border-white/5 py-4 my-2 text-[10px] tracking-wide">
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">Framework</span> Tailwind Engine</div>
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">AI Logic Gateway</span> Operational Concierge</div>
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">UI Protocol</span> Fluid Glassmorphism</div>
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">Version Status</span> Deployment Production</div>
+                </div>
+
+                <div class="pt-2">
+                    <a href="https://saffiyyasaib111-cyber.github.io/modelAgency/" target="_blank" class="btn-action" style="border-color: var(--cyan); color: var(--cyan);">Access System</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="archive-card scroll-reveal">
+            <div class="image-viewport">
+                <div style="width: 100%; height: 100%; background: url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=1200') center/cover; filter: grayscale(1) contrast(1.05);"></div>
+            </div>
+            <div class="space-y-6">
+                <div class="flex items-center space-x-3">
+                    <span class="tech-font text-[9px] text-[var(--accent)] border border-[var(--accent)]/30 px-2 py-0.5 rounded">03</span>
+                    <p class="text-[var(--accent)] text-[9px] tracking-[.3em] font-bold uppercase">Hospitality System</p>
+                </div>
+                <h3 class="heading-font text-2xl md:text-3xl italic tracking-tighter">Royalty Inn // <br>Luxury Gateway</h3>
+                <p class="font-light text-white/60 leading-relaxed text-xs md:text-sm">
+                    A streamlined, conversion-focused interface mirroring physical architectural luxury. Built to reduce booking choice paralysis through visual hierarchy and high-fidelity storytelling for high-end market properties.
+                </p>
+
+                <div class="grid grid-cols-2 gap-4 border-t border-b border-white/5 py-4 my-2 text-[10px] tracking-wide">
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">Core Tech</span> HTML5 Semantic / CSS3</div>
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">Interface Optimization</span> Responsive Flow Matrix</div>
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">Aesthetic Profile</span> High Contrast Minimalist</div>
+                    <div><span class="text-white/30 uppercase block text-[8px] mb-1">Functional Focus</span> Booking Conversion</div>
+                </div>
+
+                <div class="pt-2">
+                    <a href="https://saffiyyasaib111-cyber.github.io/hotel-royaltyinn/" target="_blank" class="btn-action">Verify Live Site</a>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="py-16 text-center border-t border-white/5 opacity-30 text-[9px] tracking-[0.5em] uppercase px-6">
+        © 2026 INFINITY DIGITAL ARCHITECTS | CRAFTING DIGITAL LEGACIES
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // RUNNING CURSOR TRANSFORMS
+        const cursor = document.getElementById('cursor');
+        document.addEventListener('mousemove', (e) => {
+            cursor.style.left = e.clientX + 'px'; cursor.style.top = e.clientY + 'px';
+        });
+
+        // INTERSECTION OBSERVER FOR REVEALS
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('reveal-visible');
+            });
+        }, { threshold: 0.05 });
+        
+        document.querySelectorAll('.scroll-reveal').forEach(el => observer.observe(el));
+
+        // MOUSE HOVER TRANSFORM LOGIC FOR LINKS AND INTEGRATED CARDS
+        document.querySelectorAll('a, .archive-card, .bg-white\/\\[0\\.02\\]').forEach(item => {
+            item.addEventListener('mouseenter', () => cursor.style.transform = 'scale(4.5)');
+            item.addEventListener('mouseleave', () => cursor.style.transform = 'scale(1)');
+        });
+    </script>
+</body>
+</html>

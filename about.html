@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Our Manifesto & Process | Infinity Digital</title>
+
+    <!-- UI Core Architecture Engines -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght=500;600;700&family=Inter:wght=300;400;500;600&family=Manrope:wght=400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #030303;
+            --card-bg: #09090b;
+            --accent-blue: #2563eb;
+            --text-main: #ffffff;
+            --text-muted: #a1a1aa;
+            --border-subtle: #18181b;
+        }
+
+        /* Custom Inertial Hardware Cursor Reset */
+        html, body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            width: 100%;
+            min-height: 100%;
+            -webkit-font-smoothing: antialiased;
+            cursor: none;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Elements that require cursor hiding override safely */
+        a, button, input, select, textarea, .group {
+            cursor: none !important;
+        }
+
+        .font-heading { font-family: 'Clash Display', sans-serif; }
+        .font-body { font-family: 'Manrope', sans-serif; }
+
+        /* Custom Inertial Hardware Cursor Layer */
+        #custom-cursor {
+            width: 8px;
+            height: 8px;
+            background: #ffffff;
+            border-radius: 50%;
+            position: fixed;
+            top: -20px;
+            left: -20px;
+            pointer-events: none;
+            z-index: 9999;
+            mix-blend-mode: difference;
+            transform: translate(-50%, -50%);
+            transition: width 0.15s, height 0.15s, background-color 0.15s;
+            opacity: 0;
+        }
+
+        @media (max-width: 768px) {
+            html, body, a, button, .group { cursor: auto !important; }
+            #custom-cursor { display: none !important; }
+        }
+    </style>
+</head>
+<body class="bg-black text-white min-h-screen flex flex-col justify-between">
+
+    <!-- Pointer Hardware Canvas Element -->
+    <div id="custom-cursor"></div>
+
+    <!-- 1. FIXED NAVIGATION BAR -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-black/70 backdrop-blur-md border-b border-zinc-900">
+        <div class="w-full max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2 font-heading font-bold text-sm uppercase tracking-[0.2em]">
+                <span class="w-5 h-5 rounded-full border-2 border-blue-600 inline-block"></span>
+                INFINITY <span class="text-neutral-500 font-medium">DIGITAL</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-10">
+            
+                
+                <a href="about.html" class="font-body text-xs tracking-wider text-white hover:text-blue-500 transition-colors">ABOUT</a>
+                <a href="services.html" class="font-body text-xs tracking-wider text-zinc-400 hover:text-white transition-colors">SERVICES</a>
+                <a href="index.html#work" class="font-body text-xs tracking-wider text-zinc-400 hover:text-white transition-colors">WORK</a>
+                <a href="index.html#reviews" class="font-body text-xs tracking-wider text-zinc-400 hover:text-white transition-colors">HOW WE WORK</a>
+                <a href="index.html#contact" class="font-body text-xs tracking-wider text-zinc-400 hover:text-white transition-colors">CONTACT</a>
+            </nav>
+
+            <div class="hidden md:block">
+                <a href="contact.html" class="px-6 py-3 border border-white text-white font-body text-xs font-semibold uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 flex items-center gap-2">
+                    Book A Call <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN PAGE CONTENT CONTEXT -->
+    <main class="pt-36 pb-20 flex-grow">
+        
+        <!-- SECTION HERO FRAMEWORK -->
+        <section class="w-full overflow-hidden mb-16 md:mb-24">
+            <div class="w-full max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8">
+                <p class="font-heading text-blue-500 text-xs font-semibold tracking-[0.2em] uppercase mb-3">
+                    Our Philosophy
+                </p>
+                <h1 class="font-heading text-3xl sm:text-4xl md:text-6xl font-bold tracking-tight text-white leading-tight md:leading-[1.1] max-w-4xl">
+                    We reject generic shortcuts. <br>We build digital assets that last.
+                </h1>
+            </div>
+        </section>
+
+        <!-- TWO-COLUMN BELIEF & VALUE BLOCK -->
+        <section class="w-full overflow-hidden mb-20 md:mb-28">
+            <div class="w-full max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20 items-start">
+                    
+                    <!-- Left Column: Manifesto Statement -->
+                    <div class="lg:col-span-5 space-y-6">
+                        <h2 class="font-heading text-xl sm:text-2xl font-bold text-zinc-200 uppercase tracking-wide">
+                            The Architecture of Distinction
+                        </h2>
+                        <p class="font-body text-zinc-400 text-sm leading-relaxed">
+                            At Infinity Digital, we operate under a simple rule: if it is worth building, it is worth building to absolute perfection. We don’t buy mass-market commercial themes, copy code structures, or apply lazy templates. Every system we launch is engineered piece by piece from a clean black canvas.
+                        </p>
+                    </div>
+
+                    <!-- Right Column: Core Structural Matrix (The Table Grid) -->
+                    <div class="lg:col-span-7 w-full border border-zinc-900 rounded-xl overflow-hidden bg-[#09090b]/40">
+                        <div class="grid grid-cols-3 bg-zinc-900/50 p-4 border-b border-zinc-900 font-heading text-[10px] md:text-xs font-semibold uppercase tracking-widest text-blue-500">
+                            <div class="col-span-1">Element</div>
+                            <div class="col-span-2 pl-4">Purpose</div>
+                        </div>
+                        
+                        <!-- Row 1 -->
+                        <div class="grid grid-cols-3 p-5 border-b border-zinc-900/60 items-center">
+                            <div class="col-span-1 font-heading text-xs sm:text-sm font-bold uppercase tracking-wider text-white">
+                                Design Philosophy
+                            </div>
+                            <div class="col-span-2 pl-4 font-body text-zinc-400 text-xs sm:text-sm leading-relaxed">
+                                We refuse shortcuts, cookie-cutter layers, and cheap templates. We frame every line of visual structure layout as pure, uncompromised architectural integrity.
+                            </div>
+                        </div>
+
+                        <!-- Row 2 -->
+                        <div class="grid grid-cols-3 p-5 border-b border-zinc-900/60 items-center">
+                            <div class="col-span-1 font-heading text-xs sm:text-sm font-bold uppercase tracking-wider text-white">
+                                The Workflow
+                            </div>
+                            <div class="col-span-2 pl-4 font-body text-zinc-400 text-xs sm:text-sm leading-relaxed">
+                                A dedicated, high-level nod to our integrated 1-on-1 partnership model. No hand-offs. You will experience exactly how premium, direct collaboration should feel.
+                            </div>
+                        </div>
+
+                        <!-- Row 3 -->
+                        <div class="grid grid-cols-3 p-5 items-center">
+                            <div class="col-span-1 font-heading text-xs sm:text-sm font-bold uppercase tracking-wider text-white">
+                                The Stand
+                            </div>
+                            <div class="col-span-2 pl-4 font-body text-zinc-400 text-xs sm:text-sm leading-relaxed font-semibold text-zinc-200">
+                                "We build frameworks, not just layouts." A bold statement engineered to set your brand completely apart from standard digital production agencies.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- PROCESS SEGMENTATION (How We Work Architecture) -->
+        <section class="w-full overflow-hidden border-t border-zinc-900/60 pt-20">
+            <div class="w-full max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Section Header -->
+                <div class="w-full max-w-2xl mb-12 md:mb-16">
+                    <p class="font-heading text-blue-500 text-xs font-semibold tracking-[0.2em] uppercase mb-3">
+                        Execution Blueprint
+                    </p>
+                    <h2 class="font-heading text-2xl sm:text-3xl md:text-4xl font-bold tracking-tight text-white uppercase">
+                        How We Work
+                    </h2>
+                    <p class="font-body text-zinc-500 text-xs sm:text-sm mt-2">
+                        A strict, highly structured multi-phase development process designed for flawless product handoffs.
+                    </p>
+                </div>
+
+                <!-- Process Steps Cards Layout -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 w-full">
+                    
+                    <!-- Step 01 -->
+                    <div class="bg-[#09090b] border border-zinc-900 p-6 md:p-8 rounded-xl flex flex-col justify-between min-h-[220px]">
+                        <div>
+                            <div class="flex justify-between items-start mb-6">
+                                <span class="font-heading text-sm font-bold text-blue-500 tracking-wider">PHASE 01</span>
+                                <i data-lucide="compass" class="w-5 h-5 text-zinc-700"></i>
+                            </div>
+                            <h3 class="font-heading text-base font-bold text-white uppercase tracking-wide mb-2">Discovery & Strategy</h3>
+                            <p class="font-body text-zinc-400 text-xs leading-relaxed">
+                                We dissect your business objectives, map target user flows, and iron out a definitive architectural scope. No blind coding—everything starts with tactical direction.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Step 02 -->
+                    <div class="bg-[#09090b] border border-zinc-900 p-6 md:p-8 rounded-xl flex flex-col justify-between min-h-[220px]">
+                        <div>
+                            <div class="flex justify-between items-start mb-6">
+                                <span class="font-heading text-sm font-bold text-blue-500 tracking-wider">PHASE 02</span>
+                                <i data-lucide="layers" class="w-5 h-5 text-zinc-700"></i>
+                            </div>
+                            <h3 class="font-heading text-base font-bold text-white uppercase tracking-wide mb-2">Bespoke Design</h3>
+                            <p class="font-body text-zinc-400 text-xs leading-relaxed">
+                                We build clean UI/UX prototypes from a completely blank canvas. You review structural layouts tailored perfectly to your brand’s aesthetic goals.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Step 03 -->
+                    <div class="bg-[#09090b] border border-zinc-900 p-6 md:p-8 rounded-xl flex flex-col justify-between min-h-[220px]">
+                        <div>
+                            <div class="flex justify-between items-start mb-6">
+                                <span class="font-heading text-sm font-bold text-blue-500 tracking-wider">PHASE 03</span>
+                                <i data-lucide="terminal" class="w-5 h-5 text-zinc-700"></i>
+                            </div>
+                            <h3 class="font-heading text-base font-bold text-white uppercase tracking-wide mb-2">Pure Engineering</h3>
+                            <p class="font-body text-zinc-400 text-xs leading-relaxed">
+                                The design blueprints are hand-crafted into clean, valid semantic code. We optimize for lightning-fast speeds, responsive frameworks, and absolute pixel perfection.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- CLOSING COMPREHENSIVE FOOTER MATRIX -->
+    <footer class="bg-[#030303] border-t border-zinc-900 pt-12 pb-8">
+        <div class="w-full max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-zinc-600 font-body text-[11px]">
+                <p>© 2026 Infinity Digital Architects. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="privacy.html" class="hover:text-zinc-400 transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="hover:text-zinc-400 transition-colors">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Execution Logic Script Block -->
+    <script>
+        // Start UI Icon Engine
+        lucide.createIcons();
+
+        // High Performance Hardware Cursor Rendering
+        const cursor = document.getElementById('custom-cursor');
+        
+        document.addEventListener('mousemove', (e) => {
+            // Unhide on initial pointer movement registry
+            if(cursor.style.opacity === "0" || !cursor.style.opacity) {
+                cursor.style.opacity = "1";
+            }
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        // Toggle custom design tracking transformations smoothly
+        document.querySelectorAll('a, button, .group, [class*="bg-[#09090b]"]').forEach(interactiveNode => {
+            interactiveNode.addEventListener('mouseenter', () => {
+                cursor.style.width = '24px';
+                cursor.style.height = '24px';
+                cursor.style.backgroundColor = 'rgba(255, 255, 255, 0.15)';
+                cursor.style.border = '1px solid #ffffff';
+            });
+            interactiveNode.addEventListener('mouseleave', () => {
+                cursor.style.width = '8px';
+                cursor.style.height = '8px';
+                cursor.style.backgroundColor = '#ffffff';
+                cursor.style.border = 'none';
+            });
+        });
+    </script>
+</body>
+</html>

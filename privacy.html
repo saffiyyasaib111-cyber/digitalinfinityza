@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Privacy Policy | Infinity Digital</title>
+
+    <!-- UI Core Architecture Engines -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght=500;600;700&family=Inter:wght=300;400;500;600&family=Manrope:wght=400;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --bg: #030303;
+            --card-bg: #09090b;
+            --accent-blue: #2563eb;
+            --text-main: #ffffff;
+            --text-muted: #a1a1aa;
+            --border-subtle: #18181b;
+        }
+
+        /* Custom Inertial Hardware Cursor Reset */
+        html, body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            width: 100%;
+            min-height: 100%;
+            -webkit-font-smoothing: antialiased;
+            cursor: none;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Elements that require cursor hiding override safely */
+        a, button, input, select, textarea, .group {
+            cursor: none !important;
+        }
+
+        .font-heading { font-family: 'Clash Display', sans-serif; }
+        .font-body { font-family: 'Manrope', sans-serif; }
+
+        /* Custom Inertial Hardware Cursor Layer */
+        #custom-cursor {
+            width: 8px;
+            height: 8px;
+            background: #ffffff;
+            border-radius: 50%;
+            position: fixed;
+            top: -20px;
+            left: -20px;
+            pointer-events: none;
+            z-index: 9999;
+            mix-blend-mode: difference;
+            transform: translate(-50%, -50%);
+            transition: width 0.15s, height 0.15s, background-color 0.15s;
+            opacity: 0;
+        }
+
+        @media (max-width: 768px) {
+            html, body, a, button, .group { cursor: auto !important; }
+            #custom-cursor { display: none !important; }
+        }
+    </style>
+</head>
+<body class="bg-black text-white min-h-screen flex flex-col justify-between">
+
+    <!-- Pointer Hardware Canvas Element -->
+    <div id="custom-cursor"></div>
+
+    <!-- 1. FIXED NAVIGATION BAR -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-black/70 backdrop-blur-md border-b border-zinc-900">
+        <div class="w-full max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8 h-24 flex items-center justify-between">
+            <a href="index.html" class="flex items-center gap-2 font-heading font-bold text-sm uppercase tracking-[0.2em]">
+                <span class="w-5 h-5 rounded-full border-2 border-blue-600 inline-block"></span>
+                INFINITY <span class="text-neutral-500 font-medium">DIGITAL</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-10">
+                <a href="index.html" class="font-body text-xs tracking-wider text-zinc-400 hover:text-white transition-colors">HOME</a>
+                <a href="about.html" class="font-body text-xs tracking-wider text-zinc-400 hover:text-white transition-colors">ABOUT</a>
+                <a href="services.html" class="font-body text-xs tracking-wider text-zinc-400 hover:text-white transition-colors">SERVICES</a>
+                <a href="index.html#work" class="font-body text-xs tracking-wider text-zinc-400 hover:text-white transition-colors">WORK</a>
+                <a href="index.html#reviews" class="font-body text-xs tracking-wider text-zinc-400 hover:text-white transition-colors">REVIEWS</a>
+                <a href="contact.html" class="font-body text-xs tracking-wider text-zinc-400 hover:text-white transition-colors">CONTACT</a>
+            </nav>
+
+            <div class="hidden md:block">
+                <a href="contact.html" class="px-6 py-3 border border-white text-white font-body text-xs font-semibold uppercase tracking-widest hover:bg-white hover:text-black transition-all duration-300 flex items-center gap-2">
+                    Book A Call <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- MAIN PAGE CONTENT CONTEXT -->
+    <main class="pt-36 pb-20 flex-grow">
+        <section class="w-full overflow-hidden">
+            <div class="w-full max-w-[900px] mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Page Header -->
+                <div class="border-b border-zinc-900 pb-8 mb-12">
+                    <p class="font-heading text-blue-500 text-xs font-semibold tracking-[0.2em] uppercase mb-3">
+                        Data Sovereignty ✨
+                    </p>
+                    <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight text-white uppercase">
+                        Privacy Policy
+                    </h1>
+                    <p class="font-body text-zinc-500 text-xs mt-3 font-mono">
+                        LAST MODIFIED: JUNE 2026
+                    </p>
+                </div>
+
+                <!-- Privacy Content Matrix -->
+                <div class="space-y-10 font-body text-sm text-zinc-400 leading-relaxed">
+                    
+                    <!-- Introduction -->
+                    <p class="text-zinc-300 text-base">
+                        At Infinity Digital, we operate under a strict commitment to architectural integrity and absolute transparency. This Privacy Policy outlines exactly how our studio handles, secures, and routes your informational touchpoints. By utilizing our platforms, custom design assets, or initiating a digital project blueprint, you explicitly trust us with your data, and we protect it with the same precision we apply to our hand-crafted code.
+                    </p>
+
+                    <!-- Section 1 -->
+                    <div class="space-y-3">
+                        <h2 class="font-heading text-base sm:text-lg font-bold text-white uppercase tracking-wider flex items-center gap-2">
+                            <span class="text-blue-500 font-mono text-xs">01 /</span> Data Collection Channels
+                        </h2>
+                        <p>
+                            We believe in clean data handling, which means we strictly collect the minimal information required to execute your project. When you interact with our platform, we safely capture the operational parameters you voluntarily input into our secure intake channels—including your name, secure email address, telephone or WhatsApp contact numbers, and specific project objectives. Additionally, our systems log basic, completely anonymous technical metrics (such as your browser type and device framework) solely to ensure our custom user interfaces load lightning-fast without clipping.
+                        </p>
+                    </div>
+
+                    <!-- Section 2 -->
+                    <div class="space-y-3">
+                        <h2 class="font-heading text-base sm:text-lg font-bold text-white uppercase tracking-wider flex items-center gap-2">
+                            <span class="text-blue-500 font-mono text-xs">02 /</span> Strategic Data Utilization
+                        </h2>
+                        <p>
+                            Your data is utilized exclusively to fuel our 1-on-1 partnership model and deliver bespoke digital solutions. We use your contact details and project parameters strictly to transmit discovery frameworks, construct custom design guidelines, and communicate throughout your development scope of work. Infinity Digital stands on a firm principle of data privacy: we do not use invasive background tracking, nor will we ever sell, lease, or distribute your private business information or project blueprints to third-party marketing databases.
+                        </p>
+                    </div>
+
+                    <!-- Section 3 -->
+                    <div class="space-y-3">
+                        <h2 class="font-heading text-base sm:text-lg font-bold text-white uppercase tracking-wider flex items-center gap-2">
+                            <span class="text-blue-500 font-mono text-xs">03 /</span> Third-Party Infrastructure Routing
+                        </h2>
+                        <p>
+                            While our front-end interfaces are engineered piece-by-piece from a clean canvas, our system securely routes data through verified external infrastructure engines to ensure seamless communication. When you submit an inquiry form, your details are encrypted and transmitted via Formspree to safely land in our secure email network. Likewise, choosing to launch an instant message text instantly initializes an external secure connection through WhatsApp Web Services. These endpoints are strictly utilized to streamline your intake experience, and their independent privacy guardrails apply once data is securely routed.
+                        </p>
+                    </div>
+
+                    <!-- Section 4 -->
+                    <div class="space-y-3">
+                        <h2 class="font-heading text-base sm:text-lg font-bold text-white uppercase tracking-wider flex items-center gap-2">
+                            <span class="text-blue-500 font-mono text-xs">04 /</span> Data Retention & Your Sovereignty
+                        </h2>
+                        <p>
+                            We maintain your project communication parameters on file only for as long as necessary to fulfill our operational and development agreements. Because we respect your absolute data sovereignty, you retain full rights over your information at all times. You may contact our secure node at any point to request a comprehensive review, structural update, or the complete permanent erasure of your archived contact records and configuration logs from our local studio databases.
+                        </p>
+                    </div>
+
+                    <!-- Support Contact Frame -->
+                    <div class="bg-[#09090b] border border-zinc-900 p-6 rounded-xl mt-12">
+                        <h3 class="font-heading text-sm font-bold text-white uppercase tracking-wide mb-2">
+                            Data Privacy Node & Support
+                        </h3>
+                        <p class="text-xs text-zinc-500 mb-4">
+                            To execute your rights to data erasure, or if you require additional clarification on our framework routing protocols, contact us directly:
+                        </p>
+                        <a href="mailto:infinitydigital.za@gmail.com" class="text-xs font-semibold text-blue-500 hover:text-blue-400 transition-colors font-mono">
+                            infinitydigital.za@gmail.com
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- CLOSING COMPREHENSIVE FOOTER MATRIX -->
+    <footer class="bg-[#030303] border-t border-zinc-900 pt-12 pb-8">
+        <div class="w-full max-w-[1300px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 text-zinc-600 font-body text-[11px]">
+                <p>© 2026 Infinity Digital Architects. All rights reserved.</p>
+                <div class="flex items-center gap-6">
+                    <a href="privacy.html" class="text-zinc-400 hover:text-zinc-300 transition-colors">Privacy Policy</a>
+                    <a href="terms.html" class="text-zinc-400 hover:text-zinc-300 transition-colors">Terms & Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Execution Logic Script Block -->
+    <script>
+        // Start UI Icon Engine
+        lucide.createIcons();
+
+        // High Performance Hardware Cursor Rendering
+        const cursor = document.getElementById('custom-cursor');
+        
+        document.addEventListener('mousemove', (e) => {
+            if(cursor.style.opacity === "0" || !cursor.style.opacity) {
+                cursor.style.opacity = "1";
+            }
+            cursor.style.left = e.clientX + 'px';
+            cursor.style.top = e.clientY + 'px';
+        });
+
+        // Toggle custom design tracking transformations smoothly
+        document.querySelectorAll('a, button, .group').forEach(interactiveNode => {
+            interactiveNode.addEventListener('mouseenter', () => {
+                cursor.style.width = '24px';
+                cursor.style.height = '24px';
+                cursor.style.backgroundColor = 'rgba(255, 255, 255, 0.15)';
+                cursor.style.border = '1px solid #ffffff';
+            });
+            interactiveNode.addEventListener('mouseleave', () => {
+                cursor.style.width = '8px';
+                cursor.style.height = '8px';
+                cursor.style.backgroundColor = '#ffffff';
+                cursor.style.border = 'none';
+            });
+        });
+    </script>
+</body>
+</html>
